@@ -1,0 +1,5 @@
+models:
+  research: "openrouter/mistralai/mistral-7b-instruct"
+  audience: "openrouter/mistralai/mistral-7b-instruct"
+  analysis: "openrouter/mistralai/mistral-7b-instruct"
+  recommendation: "openrouter/meta-llama/llama-3-8b-instruct"

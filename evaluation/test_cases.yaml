@@ -1,0 +1,10 @@
+# Deterministic test cases for the workflow.
+# Each case defines a prompt and the keys that must appear in the final state.
+
+- name: simple_market_analysis
+  prompt: "Assess market for a new smartwatch"
+  expected_keys:
+    - research_output
+    - audience_output
+    - analysis_output
+    - recommendation_output
